@@ -93,9 +93,9 @@ app.post('/blogs', (req,res)=>{
     //          error : error.message
     //  })        
 })
-app.get("/",(req,res)=>{
-    res.send("backend is running")
-});
+// app.get("/",(req,res)=>{
+//     res.send("backend is running")
+// });
 
 app.patch('/blogs/:id', (req, res) => {
 
